@@ -1,13 +1,13 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Pagina-1" id="bMAQBqQTSskjFwqwFn8u">
-    <mxGraphModel dx="1355" dy="718" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2049" dy="1103" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="TEp35lAjdyqUnbLiRw4K-21" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="StudentUI" vertex="1">
+        <mxCell id="TEp35lAjdyqUnbLiRw4K-21" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="studentContentUI" vertex="1">
           <mxGeometry height="260" width="310" x="1330" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-13" parent="TEp35lAjdyqUnbLiRw4K-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;div&gt;+ workFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;- QuizHander(QuizHandler:Quizhandler)&lt;/div&gt;&lt;div&gt;- QuestionHandler:(QuestionHandler:QuestionHandler)&lt;/div&gt;&lt;div&gt;- SubjectHandler: (SubjectHander: SubjectHandler)&lt;/div&gt;&lt;div&gt;- ResultHandler: (ResultHandler:ResultHandler)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;+ menuFrame(tk.Frame)&lt;/div&gt;" vertex="1">
+        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-13" parent="TEp35lAjdyqUnbLiRw4K-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;div&gt;+ menuFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;+ workFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;- QuizHander(QuizHandler:Quizhandler)&lt;/div&gt;&lt;div&gt;- QuestionHandler:(QuestionHandler:QuestionHandler)&lt;/div&gt;&lt;div&gt;- SubjectHandler: (SubjectHander: SubjectHandler)&lt;/div&gt;&lt;div&gt;- ResultHandler: (ResultHandler:ResultHandler)&lt;/div&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="94" width="310" y="26" as="geometry" />
         </mxCell>
         <mxCell id="TEp35lAjdyqUnbLiRw4K-22" parent="TEp35lAjdyqUnbLiRw4K-21" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
@@ -40,17 +40,17 @@
         <mxCell id="PSHTJ_ni5DICCJP9iauk-4" parent="PSHTJ_ni5DICCJP9iauk-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;DBhandler(DBhandler:DBhander)&lt;/div&gt;&lt;div&gt;+ &lt;span style=&quot;color: rgb(0, 102, 0);&quot;&gt;getCurrentDate&lt;/span&gt;()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 102, 51);&quot;&gt;+ getLastID(): int&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 102, 0);&quot;&gt;+ getHash(password: string): string&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(0, 102, 0);&quot;&gt;+ authorize(user: string, password: string): list | bool&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="290" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="WorkframeUI" vertex="1">
-          <mxGeometry height="350" width="330" x="410" y="80" as="geometry" />
+        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="TeacherUI" vertex="1">
+          <mxGeometry height="370" width="330" x="410" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-6" parent="Iu4oHhkGdJu1NXYRt0eP-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ workFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;- QuizHander(QuizHandler:Quizhandler)&lt;/div&gt;&lt;div&gt;- QuestionHandler:(QuestionHandler:QuestionHandler)&lt;/div&gt;&lt;div&gt;- SubjectHandler: (SubjectHander: SubjectHandler)&lt;/div&gt;&lt;div&gt;- ResultHandler: (ResultHandler:ResultHandler)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="84" width="330" y="26" as="geometry" />
+        <mxCell id="Iu4oHhkGdJu1NXYRt0eP-6" parent="Iu4oHhkGdJu1NXYRt0eP-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ menuFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;+ workFrame(tk.Frame)&lt;/div&gt;&lt;div&gt;- QuizHander(QuizHandler:Quizhandler)&lt;/div&gt;&lt;div&gt;- QuestionHandler:(QuestionHandler:QuestionHandler)&lt;/div&gt;&lt;div&gt;- SubjectHandler: (SubjectHander: SubjectHandler)&lt;/div&gt;&lt;div&gt;- ResultHandler: (ResultHandler:ResultHandler)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="104" width="330" y="26" as="geometry" />
         </mxCell>
         <mxCell id="Iu4oHhkGdJu1NXYRt0eP-7" parent="Iu4oHhkGdJu1NXYRt0eP-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="18" width="330" y="110" as="geometry" />
+          <mxGeometry height="18" width="330" y="130" as="geometry" />
         </mxCell>
         <mxCell id="Iu4oHhkGdJu1NXYRt0eP-8" parent="Iu4oHhkGdJu1NXYRt0eP-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;WorkframeUI(workframe:WorkframeUI)&lt;/div&gt;&lt;div&gt;+ makeAddQuestionGUI()&lt;/div&gt;&lt;div&gt;+ destroyAddQuestionGUI()&lt;/div&gt;&lt;div&gt;+ makeAddQuestionToQuizGUI()&lt;/div&gt;&lt;div&gt;+ destroyAddQuestionToQuizGui()&lt;/div&gt;&lt;div&gt;+ makeEditQuestionGUI()&lt;/div&gt;&lt;div&gt;+ destroyEditQuestionGUI()&lt;/div&gt;&lt;div&gt;+ MakeRemoveQuestionFromQuizGuUI)&lt;/div&gt;&lt;div&gt;+ destroyRemoveQuestionFromQuizGUI()&lt;/div&gt;&lt;div&gt;+ makeDeleteQuestionGUI()&lt;/div&gt;&lt;div&gt;+ destroyDeleteQuestionGUI)&lt;/div&gt;&lt;div&gt;+ makeDeleteQuizGUI()&lt;/div&gt;&lt;div&gt;+ destroyDeleteQuizGUI()&lt;/div&gt;&lt;div&gt;+ makeSeeResultListGUI()&lt;/div&gt;&lt;div&gt;+ destroySeeResultListGUI()&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="222" width="330" y="128" as="geometry" />
+          <mxGeometry height="222" width="330" y="148" as="geometry" />
         </mxCell>
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-2" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="8" width="2450" y="480" as="geometry" />
@@ -88,13 +88,13 @@
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-13" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Quiz" vertex="1">
           <mxGeometry height="210.75" width="175" x="1180" y="610" as="geometry" />
         </mxCell>
-        <mxCell id="eGFY4pNBPbDR_Yu1vNYq-14" parent="eGFY4pNBPbDR_Yu1vNYq-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- quizid: integer&lt;/div&gt;&lt;div&gt;- quizname: string&lt;/div&gt;&lt;div&gt;- creatorid: integer&lt;/div&gt;&lt;div&gt;- questions: list&lt;/div&gt;" vertex="1">
+        <mxCell id="eGFY4pNBPbDR_Yu1vNYq-14" parent="eGFY4pNBPbDR_Yu1vNYq-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- quizid: integer&lt;/div&gt;&lt;div&gt;- quizname: string&lt;/div&gt;&lt;div&gt;- creatorid: integer&lt;/div&gt;&lt;div&gt;- questions: list:&amp;lt;Question&amp;gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60.75" width="175" y="26" as="geometry" />
         </mxCell>
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-15" parent="eGFY4pNBPbDR_Yu1vNYq-13" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
           <mxGeometry height="14" width="175" y="86.75" as="geometry" />
         </mxCell>
-        <mxCell id="eGFY4pNBPbDR_Yu1vNYq-16" parent="eGFY4pNBPbDR_Yu1vNYq-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getQuestionID(): integer&lt;/div&gt;&lt;div&gt;+ getQuestion(): string&lt;/div&gt;&lt;div&gt;+ getrightAnswer: string&lt;/div&gt;&lt;div&gt;+ getexplanation(): string&lt;/div&gt;&lt;div&gt;+ getCreator(): string&lt;/div&gt;&lt;div&gt;+ getAnswers(): list&lt;/div&gt;" vertex="1">
+        <mxCell id="eGFY4pNBPbDR_Yu1vNYq-16" parent="eGFY4pNBPbDR_Yu1vNYq-13" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;+ getQuestionID(): integer&lt;/div&gt;&lt;div&gt;+ getQuestion(): string&lt;/div&gt;&lt;div&gt;+ getrightAnswer: string&lt;/div&gt;&lt;div&gt;+ getexplanation(): string&lt;/div&gt;&lt;div&gt;+ getCreator(): Teacher&lt;/div&gt;&lt;div&gt;+ getAnswers(): list&lt;/div&gt;" vertex="1">
           <mxGeometry height="110" width="175" y="100.75" as="geometry" />
         </mxCell>
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-17" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Result" vertex="1">
@@ -110,7 +110,7 @@
           <mxGeometry height="166" width="290" y="179" as="geometry" />
         </mxCell>
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-21" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Teacher" vertex="1">
-          <mxGeometry height="191.5" width="290" x="510" y="601" as="geometry" />
+          <mxGeometry height="191.5" width="290" x="440" y="601" as="geometry" />
         </mxCell>
         <mxCell id="eGFY4pNBPbDR_Yu1vNYq-22" parent="eGFY4pNBPbDR_Yu1vNYq-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="&lt;div&gt;- teacherid: integer&lt;/div&gt;&lt;div&gt;- teachername: string&lt;/div&gt;&lt;div&gt;- teacherusername: string&lt;/div&gt;&lt;div&gt;- isAuthorized: bool&lt;/div&gt;" vertex="1">
           <mxGeometry height="64" width="290" y="26" as="geometry" />
